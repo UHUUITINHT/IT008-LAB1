@@ -1,0 +1,19 @@
+# Thư mục build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# File tạm
+*.log
+*.tmp
+*.cache
+
+# Cấu hình riêng máy
+*.userprefs
+
+# Các file index của VS
+*.vsidx
